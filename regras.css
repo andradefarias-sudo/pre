@@ -1,0 +1,117 @@
+/* Configurações globais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #F7B4C6; /* Mantém sua cor de fundo original */
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Caixa principal que segura o texto */
+.container {
+    background-color: #ffffff;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 700px; /* Evita que o texto fique esticado demais no PC */
+}
+
+/* Cabeçalho */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #F7B4C6;
+    padding-bottom: 15px;
+}
+
+h1 {
+    font-size: 1.8rem;
+    color: #222;
+    line-height: 1.2;
+}
+
+h1 span {
+    color: #0056b3; /* Destaca a palavra Blackjack */
+}
+
+h4 {
+    margin-top: 10px;
+    color: #666;
+    font-weight: normal;
+    font-style: italic;
+}
+
+/* Conteúdo das regras */
+.conteudo h2 {
+    font-size: 1.3rem;
+    color: #0056b3;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.conteudo p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #444;
+}
+
+.conteudo ul {
+    list-style-position: inside; /* Garante que os tópicos fiquem alinhados no celular */
+    margin-left: 5px;
+}
+
+.conteudo li {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #444;
+    margin-bottom: 8px;
+}
+
+/* Botão Voltar */
+footer {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.botao-voltar {
+    display: inline-block;
+    background-color: #0056b3;
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.botao-voltar:hover {
+    background-color: #003d82;
+}
+
+/* Ajustes específicos para Computador */
+@media (min-width: 768px) {
+    body {
+        padding: 40px;
+    }
+
+    .container {
+        padding: 40px;
+    }
+
+    h1 {
+        font-size: 2.3rem;
+    }
+
+    .conteudo h2 {
+        font-size: 1.5rem;
+    }
+}

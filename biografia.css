@@ -1,0 +1,162 @@
+/* Reset e configurações de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-image: url('https://wallpaperaccess.com/full/2179130.jpg'); 
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    background-attachment: fixed;
+    min-height: 100vh;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* Container que limita o conteúdo no computador */
+.container {
+    width: 100%;
+    max-width: 900px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* Cabeçalho */
+header h1 {
+    color: #FAF9F6;
+    text-align: center;
+    font-size: 2.2rem;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+/* Menu de Âncoras */
+.links-navegacao {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+.links-navegacao a {
+    background-color: rgba(255, 255, 255, 0.85);
+    color: #000;
+    padding: 8px 16px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: bold;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.links-navegacao a:hover {
+    background-color: hotpink;
+    color: white;
+}
+
+/* Caixa com Texto e Efeito Blur */
+.cartao-texto {
+    background-color: rgba(255, 255, 255, 0.4);
+    border: 2px solid hsl(0, 0%, 0%);
+    border-radius: 12px;
+    padding: 20px;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px); /* Suporte para Safari */
+}
+
+.cartao-texto p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #000000;
+    margin-bottom: 20px;
+}
+
+.cartao-texto h3 {
+    font-size: 1.4rem;
+    color: black;
+    margin-top: 30px;
+    margin-bottom: 10px;
+    transition: color 0.4s ease;
+}
+
+/* Destaque quando o link de âncora é clicado */
+.cartao-texto h3:target {
+    color: #ff00c8a9; 
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.5); 
+}
+
+/* Cores específicas dos grupos do NCT */
+.nct, .nct127 {
+    color: #55af02; /* Ajustado levemente do original para dar melhor contraste sobre o fundo claro */
+    font-weight: bold;
+}
+
+.nctwish {
+    color: #1a8a1a;
+    font-weight: bold;
+}
+
+/* Galerias de Imagens Responsivas */
+.galeria-imagens {
+    display: flex;
+    flex-direction: column; /* Empilha no celular */
+    gap: 15px;
+}
+
+.galeria-imagens img {
+    width: 100%;
+    height: auto;
+    max-height: 350px;
+    object-fit: cover; /* Recorta a imagem sem distorcê-la */
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Botão de Voltar */
+footer {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.botao-voltar {
+    display: inline-block;
+    background-color: #0056b3;
+    color: white;
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.botao-voltar:hover {
+    background-color: #003d82;
+}
+
+/* Ajustes Específicos para Computador (Telas a partir de 768px) */
+@media (min-width: 768px) {
+    header h1 {
+        font-size: 3rem;
+    }
+
+    .links-navegacao {
+        gap: 15px;
+    }
+
+    .cartao-texto {
+        padding: 40px;
+    }
+
+    .galeria-imagens {
+        flex-direction: row; /* Coloca lado a lado no computador */
+    }
+
+    .galeria-imagens img {
+        flex: 1; /* Faz as duas imagens dividirem o mesmo espaço igualmente */
+    }
+}
